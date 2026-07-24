@@ -1,0 +1,6 @@
+{
+  "name": "𝐌𝐑𝟕 طلباتي",
+  "description": "تطبيق أندرويد احترافي شامل لإدارة قوائم التسوق والمنتجات والمتاجر والتصنيفات والفواتير أوفلاين 100%",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
